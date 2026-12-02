@@ -521,7 +521,7 @@
             "open_issues": 116,
             "owner": "clovaai",
             "repo": "CRAFT-pytorch",
-            "stars": 3408,
+            "stars": 3410,
             "topics": [
               "craft",
               "curved-text",
@@ -1073,11 +1073,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T22:46:00Z",
+            "last_commit": "2026-12-01T17:50:15Z",
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77633,
+            "stars": 77632,
             "topics": []
           },
           "first_seen": "2026-08-28T06:57:01.923Z"
@@ -1094,11 +1094,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T22:46:00Z",
+            "last_commit": "2026-12-01T17:50:15Z",
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77633,
+            "stars": 77632,
             "topics": []
           },
           "first_seen": "2026-08-28T06:57:01.923Z"
@@ -1279,7 +1279,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:53:58.838Z",
+    "last_updated": "2026-12-02T18:15:43.357Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for text detection/recognition (optical character recognition ) with deep learning methods.",
